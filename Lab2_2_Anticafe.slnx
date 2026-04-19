@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Anticafe.BLL/Anticafe.BLL.csproj" />
+  <Project Path="Anticafe.DAL/Anticafe.DAL.csproj" />
+  <Project Path="Anticafe.UI/Anticafe.UI.csproj" />
+</Solution>
